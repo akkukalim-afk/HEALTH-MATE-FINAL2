@@ -1,0 +1,51 @@
+{
+  "brand": {
+    "name": "WebPilot Health",
+    "tagline": "Care. Closer. Always.",
+    "subline": "Talk. Book. Get Care. All in one place."
+  },
+  "landing": {
+    "welcomePrefix": "Welcome to",
+    "subtitle": "Your AI Hospital Companion",
+    "loginBtn": "Login to Continue",
+    "createAccountBtn": "Create New Account",
+    "trusted": "Trusted by thousands of patients",
+    "features": {
+      "voiceTitle": "Voice First Assistant",
+      "voiceDesc": "Speak naturally with your hospital receptionist",
+      "langTitle": "Multiple Languages",
+      "langDesc": "11 Indian & global languages",
+      "safeTitle": "Safe & Secure",
+      "safeDesc": "Clinical triage & DPDP privacy"
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "journey": "My Journey",
+    "appointments": "Appointments",
+    "reports": "Reports",
+    "medicineAlarms": "Medicine Alarm",
+    "settings": "Settings",
+    "staff": "Staff Queue",
+    "admin": "Admin",
+    "logout": "Logout"
+  },
+  "home": {
+    "greeting": "Welcome to the hospital, how can I help you?",
+    "chooseLanguage": "Choose Language",
+    "moreLanguages": "More",
+    "youCanSayOrType": "You can say or type...",
+    "tapToSpeak": "Tap to speak",
+    "listening": "Listening...",
+    "typePlaceholder": "Type your symptoms or question...",
+    "quickActions": {
+      "book": "Book an Appointment",
+      "findDoctor": "Find a Doctor",
+      "journey": "Know My Journey",
+      "billing": "Get Billing Details",
+      "medicine": "Medicine Information",
+      "talkDoctor": "Talk to a Doctor"
+    }
+  },
+  "disclaimer": "WebPilot Health is an administrative and navigation assistant. It does not provide medical diagnosis or treatment. In an emergency, call 112 or 108."
+}
